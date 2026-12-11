@@ -29,6 +29,10 @@ This means:
 - The `Ha` and `Ms` scripts require additional proprietary data that is not part of this repository.
 - The `Hc` graph-neural-network workflow requires the `GNN_Uncertainty` submodule to be present.
 
+## Reported Gaussian-process results
+
+The Curie-temperature Gaussian-process regression (GPR) results in Table 1 do not match the shipped per-seed results. Table 1 reports a test MAE of 78.52 ± 3.47 K, RMSE of 122.57 K, and R² of 0.809 over ten seeds. The repository file [scripts/out_evaluate_uncertainty_TC_gpr/uncertainty_metrics_by_seed.csv](./scripts/out_evaluate_uncertainty_TC_gpr/uncertainty_metrics_by_seed.csv) gives a test MAE of 97.60 ± 3.38 K, RMSE of 142.15 K, and R² of 0.743. The random forest and Bayesian neural network results reproduce from their shipped per-seed files. The Table 1 GPR values may have been produced with a different random seed.
+
 ## Quick setup
 
 ### 1. Get the repository
